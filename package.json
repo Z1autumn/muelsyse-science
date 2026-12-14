@@ -1,0 +1,25 @@
+{
+  "name": "muelsyse-science",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A frame-based 2D music video workflow with Node.js, Canvas and FFmpeg",
+  "engines": {
+    "node": ">=22.15.0"
+  },
+  "scripts": {
+    "test": "node --test test/project.test.cjs",
+    "demo": "node render.cjs demo",
+    "still": "node render.cjs still",
+    "preview": "node render.cjs proof",
+    "check": "node tools/check.cjs",
+    "film": "node render.cjs film",
+    "film:cache": "node render.cjs cache",
+    "analyse": "node tools/analyze.cjs",
+    "mouths": "node tools/mouth.cjs"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "0.1.100",
+    "sharp": "0.35.5"
+  },
+  "license": "MIT"
+}
